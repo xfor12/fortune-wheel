@@ -4,11 +4,24 @@
         <h1>fortune wheel</h1>
     </head>
     <body>
-        <canvas></canvas>
+        <h2 id="result">result: </h2>
+        <canvas class="wheel" width="200" height="100"></canvas>
         <div class="input_box">
-            <input type="text" placeholder="item name">
-            <button>add</button>
+            <input type="text" placeholder="item name" class="input">
+            <button id="add">add</button>
         </div>
-        <button>roll</button>
+        <button class="roll">roll</button>
     </body>
 </html>
+
+<script>
+    let items = [];
+    let input = document.getElementById("input");
+    let addbt = document.getElementById("add");
+    let rollbt = document.getElementsByClassName("roll");
+    let resultbox = document.getElementById("result");
+
+    rollbt.addEventlistener("click", function(){
+        
+    });
+</script>
